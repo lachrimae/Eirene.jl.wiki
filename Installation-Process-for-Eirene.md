@@ -17,7 +17,7 @@ I have very little exposure to these Windows tools, so you'll need to consult th
 
 I'm using Julia 1.1.0. I recommend getting this version because if you use a different version then you may run into issues I don't know about. 
 
-You'll want to consult these [installation instructions](https://julialang.org/downloads/platform.html). If you have a package manager like Chocolatey, Homebrew or APT then you may be tempted to use them to install Julia. These package managers might not give you an up-to-date version of Julia, so double check that you're installing 1.1.0 if you use these. 
+You'll want to consult these [installation instructions](https://julialang.org/downloads/platform.html). If you have a package manager like Chocolatey, Homebrew or APT then you may be tempted to use it to install Julia. These package managers might not give you an up-to-date version of Julia, so double check that you're installing 1.1.0 if you use these. 
 
 If you're not using a package manager, the download you need is [on this page.](https://julialang.org/downloads/)
 
