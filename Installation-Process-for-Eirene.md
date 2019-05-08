@@ -34,4 +34,4 @@ Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to insta
 ### Fix the dependencies
 I recreated the installation process on a Linux virtual machine. Your experience will probably go similarly to this. 
 
-### Actually install Eirene. 
+### Actually install Eirene 
