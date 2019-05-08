@@ -11,8 +11,6 @@ If you're running Mac OSX, then you have a terminal program called "Terminal". T
 
 If you're running Windows, then there are a couple of options. If you're running anything newer than Windows 7 then you probably want to use the Microsoft-developed tool PowerShell. The documentation, including installation instructions, is [here.](https://docs.microsoft.com/en-us/powershell/#pivot=main&panel=getstarted) Alternatively, if you're using Windows but you want a command-line system that is more like Mac/Linux, then install [MinGW](http://mingw.org/) or [Cygwin.](https://www.cygwin.com/)
 
-I have very little exposure to these Windows tools, so you'll need to consult the documentation to find out how to use them. 
-
 ## Get Julia. 
 
 I'm using Julia 1.1.0. I recommend getting this version because if you use a different version then you may run into issues I don't know about. 
