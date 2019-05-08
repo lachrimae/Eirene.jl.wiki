@@ -21,7 +21,7 @@ If you're not using a package manager, the download you need is [on this page.](
 
 ## Get Eirene.
 
-In order to get Eirene, you need to install its dependencies first. For whatever reason, this process is a little bit finnicky. 
+In order to get Eirene, you need to install its dependencies first. For whatever reason, this process is finnicky. 
 
 ### First pass.
 
