@@ -29,7 +29,7 @@ Open your terminal and run a Julia interactive session. On Mac and Linux you do 
 
 You should see `julia>` at the bottom of your screen. Type `]` to switch to the package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. 
 
-Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. However, if your experience is like mine then it did not work. 
+Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
 
 ### Fix the dependencies
 I recreated the installation process on a Linux virtual machine. Your experience will probably go similarly to this. 
