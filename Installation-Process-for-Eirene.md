@@ -1,4 +1,4 @@
-This page is intended for the use of members of Dalhousie University in May 2019. The information may become out of date beyond that point in time. 
+This page is intended for the use of some of my colleagues in May 2019. The information may become out of date beyond that point in time. 
 
 There is an order of operations for installing Eirene on you computer. 
 1. Get a working command-line terminal. 
