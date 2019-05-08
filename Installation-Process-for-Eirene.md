@@ -23,8 +23,14 @@ If you're not using a package manager, the download you need is [on this page.](
 
 In order to get Eirene, you need to install its dependencies first. For whatever reason, this process is a little bit finnicky. 
 
+### First pass.
+
 Open your terminal and run a Julia interactive session. On Mac and Linux you do this by typing `julia` into your terminal.
 
 You should see `julia>` at the bottom of your screen. Type `]` to switch to the package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. 
 
 Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. You will likely see some error messages. 
+
+### Fix the dependencies. 
+
+### Actually install Eirene. 
