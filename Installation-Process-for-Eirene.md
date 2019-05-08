@@ -5,13 +5,13 @@ There is an order of operations for installing Eirene on you computer.
 2. Get Julia.
 3. Get Eirene. 
 
-## Get a working command-line terminal. 
+## Get a working command-line terminal
 
 If you're running Mac OSX, then you have a terminal program called "Terminal". This is typically also true if you're using Linux.
 
 If you're running Windows, then there are a couple of options. If you're running anything newer than Windows 7 then you probably want to use the Microsoft-developed tool PowerShell. The documentation, including installation instructions, is [here.](https://docs.microsoft.com/en-us/powershell/#pivot=main&panel=getstarted) Alternatively, if you're using Windows but you want a command-line system that is more like Mac/Linux, then install [MinGW](http://mingw.org/) or [Cygwin.](https://www.cygwin.com/)
 
-## Get Julia. 
+## Get Julia
 
 I'm using Julia 1.1.0. I recommend getting this version because if you use a different version then you may run into issues I don't know about. 
 
@@ -19,11 +19,11 @@ You'll want to consult these [installation instructions](https://julialang.org/d
 
 If you're not using a package manager, the download you need is [on this page.](https://julialang.org/downloads/)
 
-## Get Eirene.
+## Get Eirene
 
 In order to get Eirene, you need to install its dependencies first. For whatever reason, this process is finnicky. 
 
-### First pass.
+### First pass
 
 Open your terminal and run a Julia interactive session. On Mac and Linux you do this by typing `julia` into your terminal.
 
@@ -31,7 +31,7 @@ You should see `julia>` at the bottom of your screen. Type `]` to switch to the 
 
 Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. However, if your experience is like mine then it did not work. 
 
-### Fix the dependencies. 
+### Fix the dependencies
 I recreated the installation process on a Linux virtual machine. Your experience will probably go similarly to this. 
 
 ### Actually install Eirene. 
