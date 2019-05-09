@@ -38,6 +38,8 @@ Now, go back to the Julia package manager and type `add https://github.com/lachr
 
 ### Fix the dependencies
 
+Here I have recorded all of the errors I saw, in case they are the errors you will be seeing.
+
 The first error message I saw had to do with a package called HDF5. I installed it using my OS package manager (DNF). If you can't do that, [download it here.](https://www.hdfgroup.org/downloads/hdf5)
 
 Then I returned to Julia's package manager and typed `build HDF5`. This worked. 
