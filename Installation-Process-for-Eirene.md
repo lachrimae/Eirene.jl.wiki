@@ -34,7 +34,7 @@ Open your terminal and run a Julia interactive session. On Mac and Linux you do 
 
 Once you have launched the Julia interactive session, you should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia interactive session you can just press backspace. Type `update` and press return. Then press backspace and type `exit()` to close the interactive session. Then open up the session again. This allows the updates to take hold properly. 
 
-Now, go back to the Julia package manager and type `add https://github.com/lachrimae/Eirene.jl`. This installs the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
+Now, go back to the Julia package manager and type `add https://github.com/lachrimae/Eirene.jl`. This installs the bugfixed version of Eirene that I am hosting here. Then return to the interactive session and type `using Eirene`. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
 
 ### Fix the dependencies
 
