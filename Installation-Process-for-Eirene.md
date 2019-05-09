@@ -5,6 +5,8 @@ There is an order of operations for installing Eirene on you computer.
 2. Get Julia.
 3. Get Eirene. 
 
+This is not a trivial thing to do, especially if you are new to the command-line. I have written this guide so that many of the problems that will arise are pre-solved. You may still need to do some of your own troubleshooting. 
+
 ## Get a working command-line terminal
 
 If you're running Mac OSX, then you have a terminal program called "Terminal". This is typically also true if you're using Linux.
@@ -15,7 +17,7 @@ If you're running Windows, then there are a couple of options. If you're running
 
 I'm using Julia 1.1.0. I recommend getting this version because if you use a different version then you may run into issues I don't know about. 
 
-You'll want to consult these [installation instructions](https://julialang.org/downloads/platform.html). If you have a package manager like Chocolatey, Homebrew or APT then you may be tempted to use it to install Julia. These package managers might not give you an up-to-date version of Julia, so double check that you're installing 1.1.0 if you use these. 
+You'll want to consult these [installation instructions](https://julialang.org/downloads/platform.html). If you have a package manager like Chocolatey, Homebrew or APT then you may be tempted to use it to install Julia. I suggest you don't. First, these package managers might not give you an up-to-date version of Julia. Second, there have been problems reported in the past with using custom-compiled versions of Julia instead of the official binaries, affecting one of the libraries needed to install Eirene. Package managers often give you a custom-compiled binary.
 
 If you're not using a package manager, the download you need is [on this page.](https://julialang.org/downloads/)
 
@@ -23,13 +25,15 @@ If you're not using a package manager, the download you need is [on this page.](
 
 In order to get Eirene, you need to install its dependencies first. For whatever reason, this process is finnicky. 
 
-I recreated the installation process on a virtual machine running Fedora and kept track of what I needed to do. Your installation process may be similar to this one. I suggest you follow along and see if the errors you're getting are similar to mine. I could have recommended you install beforehand HDF5, ARPACK and the OpenBLAS development libraries, since those are what I ended up needing. If you use a package manager, installing those should be easy. However, if you don't use a package manager, then I suggest you confirm that you actually need all of these things first. 
+I recreated the installation process on a virtual machine running Fedora and kept track of what I needed to do. Your installation process may be similar to this one, especially on Mac/Linux, but if you're using a different system then things might be different. I suggest you follow along and see if the errors you're getting are similar to the errors I got, in which case you can apply the solutions I applied. 
+
+I could have recommended you install beforehand HDF5, ARPACK and the OpenBLAS development libraries, since those are what I ended up needing. If you use a package manager, installing those should be easy, so maybe go ahead and do that. However, if you don't use a package manager, then I suggest you install only what you need to. 
 
 ### First pass
 
 Open your terminal and run a Julia interactive session. On Mac and Linux you do this by typing `julia` into your terminal. 
 
-You should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia session you can just press backspace. 
+You should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia interactive session you can just press backspace. 
 
 Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
 
@@ -57,3 +61,6 @@ Finally I was able to do `build Arpack` in Julia's package manager.
 
 At this point, `using Eirene` worked. Note that your first successful `using Eirene` command may take a long time to run, since it is compiling all of the code. 
 
+Now, in order to verify that everything is working for you, I suggest you try the example [given by the creators of Eirene.](https://github.com/Eetion/Eirene.jl)
+
+In particular, if you can run everything but the final line (`plotclassrep_pjs(C,dim=1,class=1)`), that is a sign that either you have installed a version of Eirene other than the one I'm hosting here, or that the bugfix does not work on your system for some reason. If it's the latter issue, please get in touch with me. 
