@@ -6,7 +6,7 @@ The process of installing Eirene will probably involve a lot of troubleshooting 
 
 If you're running Mac OSX, then you have a terminal program called "Terminal". This is typically also true if you're using Linux.
 
-If you're running Windows, then there are a couple of options. If you're running anything newer than Windows 7 then you probably want to use the Microsoft-developed tool PowerShell. The documentation, including installation instructions, is [here.](https://docs.microsoft.com/en-us/powershell/#pivot=main&panel=getstarted) Alternatively, if you're using Windows but you want a command-line system that is more like Mac/Linux, then install [MinGW](http://mingw.org/) or [Cygwin.](https://www.cygwin.com/)
+If you're running Windows, then there are a couple of options. If you're running Windows 7 or newer, then you probably want to use the Microsoft-developed tool PowerShell. The documentation, including installation instructions, is [here.](https://docs.microsoft.com/en-us/powershell/#pivot=main&panel=getstarted) Alternatively, if you have an older version of Windows or you want a command-line system that is more like Mac/Linux, then install [MinGW](http://mingw.org/) or [Cygwin.](https://www.cygwin.com/)
 
 You may want to install [Chocolatey](https://chocolatey.org/) if you're on Windows or [Homebrew](https://brew.sh/) on Mac. These are package managers that will make installing some things much easier. 
 
