@@ -5,7 +5,7 @@ There is an order of operations for installing Eirene on you computer.
 2. Get Julia.
 3. Get Eirene. 
 
-This is not a trivial thing to do, especially if you are new to the command-line. I have written this guide so that many of the problems that will arise for someone new to the command-line are pre-solved. You may still need to do some of your own troubleshooting. 
+The process of installing Eirene will probably involve a lot of troubleshooting for you, so I suggest reading this guide in order to avoid some of the problems that I ran into. You may still need to do some of your own troubleshooting, however I have written this guide with the intent of pre-solving some of the problems that will arise, especially for someone new to the command-line. 
 
 ## Get a working command-line terminal
 
