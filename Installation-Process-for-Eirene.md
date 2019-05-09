@@ -16,7 +16,9 @@ I'm using Julia 1.1.0. I recommend getting this version because if you use a dif
 
 You'll want to consult these [installation instructions](https://julialang.org/downloads/platform.html). You may be tempted to use a package manager to install Julia. I suggest you don't. First, these package managers might not give you an up-to-date version of Julia. Second, there have been problems reported in the past with using custom-compiled versions of Julia instead of the official binaries, affecting one of the libraries needed to install Eirene. Package managers often give you a custom-compiled binary.
 
-If you're not using a package manager, the download you need is [on this page.](https://julialang.org/downloads/)
+If you're not using a package manager, the download you need is [on this page.](https://julialang.org/downloads/) Keep track of what directory Julia gets installed to, especially if you're using Windows.
+
+It has been reported to me that if you're using Windows, Julia may not be on your "path" when it installs. That means that your terminal will not be able to access it automatically. I'll describe that in the next section. 
 
 ## Get Eirene
 
@@ -28,9 +30,9 @@ I could have recommended you install beforehand HDF5, ARPACK and the OpenBLAS de
 
 ### First pass
 
-Open your terminal and run a Julia interactive session. On Mac and Linux you do this by typing `julia` into your terminal. 
+Open your terminal and run a Julia interactive session. On Mac and Linux you do this by typing `julia` into your terminal. You'll have to look up the process for Windows. It will depend on the terminal system you're using. If Julia did not add itself to the path, then your terminal will not recognize Julia. You need to add it to the path. Again, the process for this this will depend on the terminal system you're using. You'll have to look it up. 
 
-You should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia interactive session you can just press backspace. 
+Once you have launched the Julia interactive session, you should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia interactive session you can just press backspace. 
 
 Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
 
