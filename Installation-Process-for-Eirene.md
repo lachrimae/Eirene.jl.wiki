@@ -32,9 +32,9 @@ I could have recommended you install beforehand HDF5, ARPACK and the OpenBLAS de
 
 Open your terminal and run a Julia interactive session. On Mac and Linux you do this by typing `julia` into your terminal. You'll have to look up the process for Windows. It will depend on the terminal system you're using. If Julia did not add itself to the path, then your terminal will not recognize Julia, and will raise an error. You need to add it to the path. Again, the process for this this will depend on the terminal system you're using. You'll have to look it up. 
 
-Once you have launched the Julia interactive session, you should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia interactive session you can just press backspace. 
+Once you have launched the Julia interactive session, you should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia interactive session you can just press backspace. Type `update` and press return. 
 
-Now, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
+Once that command has completed, type `add https://github.com/lachrimae/Eirene.jl` and press return to install the bugfixed version of Eirene that I am hosting here. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
 
 ### Fix the dependencies
 
