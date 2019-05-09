@@ -13,11 +13,13 @@ If you're running Mac OSX, then you have a terminal program called "Terminal". T
 
 If you're running Windows, then there are a couple of options. If you're running anything newer than Windows 7 then you probably want to use the Microsoft-developed tool PowerShell. The documentation, including installation instructions, is [here.](https://docs.microsoft.com/en-us/powershell/#pivot=main&panel=getstarted) Alternatively, if you're using Windows but you want a command-line system that is more like Mac/Linux, then install [MinGW](http://mingw.org/) or [Cygwin.](https://www.cygwin.com/)
 
+You may want to install [Chocolatey](https://chocolatey.org/) if you're on Windows or [Homebrew](https://brew.sh/) on Mac. These are package managers that will make installing some things much easier. 
+
 ## Get Julia
 
 I'm using Julia 1.1.0. I recommend getting this version because if you use a different version then you may run into issues I don't know about. 
 
-You'll want to consult these [installation instructions](https://julialang.org/downloads/platform.html). If you have a package manager like Chocolatey, Homebrew or APT then you may be tempted to use it to install Julia. I suggest you don't. First, these package managers might not give you an up-to-date version of Julia. Second, there have been problems reported in the past with using custom-compiled versions of Julia instead of the official binaries, affecting one of the libraries needed to install Eirene. Package managers often give you a custom-compiled binary.
+You'll want to consult these [installation instructions](https://julialang.org/downloads/platform.html). You may be tempted to use a package manager to install Julia. I suggest you don't. First, these package managers might not give you an up-to-date version of Julia. Second, there have been problems reported in the past with using custom-compiled versions of Julia instead of the official binaries, affecting one of the libraries needed to install Eirene. Package managers often give you a custom-compiled binary.
 
 If you're not using a package manager, the download you need is [on this page.](https://julialang.org/downloads/)
 
@@ -53,7 +55,7 @@ I went back to Julia's package manager and typed `build MultivariateStats`. This
 
 I tried `build Arpack`, which did not work. 
 
-Then I used my OS package manager (DNF) to install arpack, arpack-static and arpack-devel. If you use a different package manager then these packages may have other names. At each stage, I tried to `build Arpack` and was unsuccessful. In order to finally `build Arpack` I had to install a package labelled openblas-devel. I am not sure whether arpack-static or arpack-devel were actually necessary, so once you are sure you have arpack I suggest you try to install openblas-devel. You can get Arpack [here](https://www.caam.rice.edu/software/ARPACK/), and openblas [here.](https://www.openblas.net/) Note that I had openblas installed already, but needed in addition the development libraries listed under openblas-devel in DNF. There may be an additional process if you're installing openblas from source to make the libraries available in this way. 
+Then I used my OS package manager (DNF) to install `arpack`, `arpack-static` and `arpack-devel`. If you use a different package manager then these packages may have other names. At each stage, I tried to `build Arpack` and was unsuccessful. In order to finally `build Arpack` I had to install a package labelled `openblas-devel`. I am not sure whether `arpack-static` or `arpack-devel` were actually necessary, so once you are sure you have core ARPACK installed, I suggest you install only `openblas-devel` and then try to `build Arpack`. You can get ARPACK [here](https://www.caam.rice.edu/software/ARPACK/), and OpenBLAS [here.](https://www.openblas.net/) Note that I had OpenBLAS installed already, but needed in addition the development libraries listed under `openblas-devel` in DNF. There may be an additional process if you're installing OpenBLAS from source to make the libraries available in this way. On the other hand, I don't think I needed to install any extra development libraries on the computer I actually use, running Manjaro. 
 
 Finally I was able to do `build Arpack` in Julia's package manager.
 
