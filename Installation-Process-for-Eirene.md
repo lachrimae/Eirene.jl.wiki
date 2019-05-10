@@ -1,4 +1,4 @@
-This page is intended for the use of some of my colleagues in May 2019. The information may become out of date beyond that point in time. In particular, there is currently a bug in the official version of Eirene which I have removed in the version I am suggesting you download. 
+This page is intended for the use of some of my colleagues in May 2019. The information may become out of date beyond that point in time.
 
 The process of installing Eirene will probably involve some troubleshooting for you. The official documentation notes that it's common to run into problems. I suggest reading this guide in case you run into the same problems that I ran into. You may still need to do some of your own troubleshooting, however I have written this guide with the intent of pre-solving some of the problems that will arise, especially for someone new to the command-line. I hope that you find this helpful. 
 
@@ -34,7 +34,7 @@ Open your terminal and run a Julia interactive session. On Mac and Linux you do 
 
 Once you have launched the Julia interactive session, you should see `julia>` at the bottom of your screen. Type `]` to switch to Julia's package manager. You should now see `(v1.1) pkg>` at the bottom of your screen. If you want to return to the Julia interactive session you can just press backspace. Type `update` and press return. Then press backspace and type `exit()` to close the interactive session. Then open up the session again. This allows the updates to take hold properly. 
 
-Now, go back to the Julia package manager and type `add https://github.com/lachrimae/Eirene.jl`. This installs the bugfixed version of Eirene that I am hosting here. Then return to the interactive session and type `using Eirene`. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
+Now, go back to the Julia package manager and type `add Eirene`. Then return to the interactive session and type `using Eirene`. If there are no error messages then you're good to go. But there are probably error messages, in which case, keep reading. 
 
 ### Fix the dependencies
 
@@ -63,5 +63,3 @@ Finally I was able to do `build Arpack` in Julia's package manager.
 At this point, `using Eirene` worked. Note that your first successful `using Eirene` command may take a long time to run, since it is compiling all of the code. 
 
 Now, in order to verify that everything is working for you, I suggest you try the example [given by the creators of Eirene.](https://github.com/Eetion/Eirene.jl)
-
-In particular, if you can run everything but the final line (`plotclassrep_pjs(C,dim=1,class=1)`), that is a sign that either you have installed a version of Eirene other than the one I'm hosting here, or that the bugfix does not work on your system for some reason. If it's the latter issue, please get in touch with me. 
