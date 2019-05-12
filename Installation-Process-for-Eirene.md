@@ -1,4 +1,4 @@
-This page is intended for the use of some of my colleagues in May 2019. The information may become out of date beyond that point in time.
+This page is intended for the use of some of my colleagues in May 2019. The information may become out of date beyond that point in time. 
 
 The process of installing Eirene will probably involve some troubleshooting for you. The official documentation notes that it's common to run into problems. I suggest reading this guide in case you run into the same problems that I ran into. You may still need to do some of your own troubleshooting, however I have written this guide with the intent of pre-solving some of the problems that will arise, especially for someone new to the command-line. I hope that you find this helpful. 
 
@@ -46,7 +46,7 @@ Then I returned to Julia's package manager and typed `build HDF5`. This worked.
 
 Then I went back to the interactive session and typed `using Eirene`. This did not work, and the error this time was about Plotly. 
 
-I went back to Julia's package manager and typed `build Plotly`. This worked. 
+I went back to Julia's package manager and typed `build Plotly`. This worked. I have heard from two people who said that this didn't work for them. In each case, going to the interactive session, and typing `using Pkg` then `Pkg.clone("Plotly")` sorted things out for them. 
 
 Then I typed `using Eirene` again in the interactive session. The error had to do with MultivariateStats. 
 
